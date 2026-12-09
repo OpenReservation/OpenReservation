@@ -31,7 +31,7 @@ docker run -d -p 8900:80 --name=reservation -v ./appsettings.json:/app/appsettin
 源码编译需要安装 dotnet core 3.1 sdk 以及 git
 
 ``` bash
-git clone https://github.com/OpenReservation/ReservationServer.git
+git clone https://github.com/OpenReservation/OpenReservation.git
 
 cd ReservationServer
 

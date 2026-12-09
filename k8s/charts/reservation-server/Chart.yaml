@@ -23,7 +23,7 @@ version: 1.0.0
 # incremented each time you make changes to the application.
 appVersion: 2.0.0
 sources:
-- https://github.com/OpenReservation/ReservationServer
+- https://github.com/OpenReservation/OpenReservation
 maintainers:
 - name: WeihanLi
   email: weihanli@outlook.com
