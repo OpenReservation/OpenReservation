@@ -40,7 +40,7 @@
     <PackageVersion Include="WeihanLi.Redis" Version="3.0.0" />
     <PackageVersion Include="WeihanLi.Web.Extensions" Version="2.4.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="Xunit.DependencyInjection" Version="12.0.1" />
+    <PackageVersion Include="Xunit.DependencyInjection" Version="[9.9.2, 10.0.0)" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
 </Project>
